@@ -19,7 +19,8 @@ jobs:
     permissions:
       contents: write
       actions: read
-    uses: bakerboy448/.github/.github/workflows/release-calver-gated.yml@3f32d193e96c22760f874cc5ae35e0f072e0a173
+    uses: bakerboy448/.github/.github/workflows/release-calver-gated.yml@958b5e1eca1f837b130d5c67a067287a5954aa73
     with:
       sha: ${{ github.event.workflow_run.head_sha }}
+      runner: '"ubuntu-latest"'
       required_workflows: ci.yml
