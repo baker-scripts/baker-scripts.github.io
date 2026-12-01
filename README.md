@@ -37,3 +37,10 @@ mkdocs serve    # http://127.0.0.1:8000
 1. Add the repo name to the `for repo in ...` list in the `sync-readmes` job.
 2. Add a nav entry to `mkdocs.yml` and a card to `docs/index.md`.
 3. Run the workflow with `workflow_dispatch`.
+
+## Development
+
+Run `pre-commit install` once per clone to install the commit and push hooks.
+
+- Commit hooks build the docs with mkdocs, matching CI.
+- Run everything with `pre-commit run --all-files --hook-stage pre-push`.
