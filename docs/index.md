@@ -24,7 +24,7 @@ hide:
       <img class="bs-card__icon" src="assets/images/projects/starr.svg" alt="" width="44" height="44" />
       <h3 class="bs-card__title">StarrScripts</h3>
     </div>
-    <p class="bs-card__desc">Bash scripts for Starr apps — custom formats, naming, and automation for Radarr, Sonarr, Lidarr, and Readarr.</p>
+    <p class="bs-card__desc">Bash and Python scripts for Radarr, Sonarr, and qBittorrent: cross-seed triggers, app updaters, duplicate finders, and ZFS snapshot cleanup.</p>
     <div class="bs-card__footer">
       <span class="bs-card__tag">Shell</span>
       <span class="bs-card__link">View docs →</span>
@@ -46,7 +46,7 @@ hide:
       <img class="bs-card__icon" src="assets/images/projects/autodns.svg" alt="" width="44" height="44" />
       <h3 class="bs-card__title">autodns</h3>
     </div>
-    <p class="bs-card__desc">Lightweight DNS updater — automatically syncs DNS records from an accessible URL, secured with a unique ID.</p>
+    <p class="bs-card__desc">Small Flask service that points a Cloudflare A record at the caller's IP.</p>
     <div class="bs-card__footer">
       <span class="bs-card__tag">Python</span>
       <span class="bs-card__link">View docs →</span>
