@@ -19,7 +19,7 @@ mkdocs serve    # http://127.0.0.1:8000
 | --- | --- |
 | `mkdocs.yml` | Site name, URL, theme (Material, slate, deep purple and amber), extensions, and nav |
 | `docs/index.md` | Home page: hero, project cards, live-app cards |
-| `docs/projects/*.md` | Placeholder copies of the project READMEs for local builds. The deploy workflow overwrites them at build time and does not commit the result; do not edit by hand. |
+| `docs/projects/*.md` | Copies of the project READMEs. The deploy workflow overwrites them at build time and does not commit the result; do not edit by hand. |
 | `docs/stylesheets/extra.css`, `docs/assets/` | Styling and images |
 | `scripts/fix-readme-links.sh` | Rewrites mirrored README links that break on this site and adds a "View on GitHub" button |
 | `renovate.json`, `.coderabbit.yaml` | Dependency updates and review config |
