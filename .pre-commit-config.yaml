@@ -9,4 +9,4 @@ repos:
         entry: bash -c 'mkdocs build -q; rc=$?; rm -rf site; exit $rc'
         pass_filenames: false
         always_run: true
-        stages: [pre-commit]
+        stages: [pre-commit, pre-push]
